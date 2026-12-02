@@ -8,6 +8,7 @@ public class MovimentoPlayer : MonoBehaviour
     private float destinoX;
     private SpriteRenderer spriteRenderer;
     public Camera cameraPrincipal;
+    [SerializeField] private Animator Animation;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -44,24 +45,42 @@ public class MovimentoPlayer : MonoBehaviour
                 Vector3 posMundo = cameraPrincipal.ScreenToWorldPoint(
                     new Vector3(posMouse.x, posMouse.y, -cameraPrincipal.transform.position.z)
                 );
-
+                //Animation.SetBool("Andando", true);
                 destinoX = posMundo.x;
+
+               
             }
+
+           
         }
 
         void MovimentarPersonagem()
         {
             Vector3 posicao = transform.position;
+            float distacia = Mathf.Abs(posicao.x - destinoX);
 
-            posicao.x = Mathf.MoveTowards(
-                posicao.x,
-                destinoX,
-                velocidade * Time.deltaTime
-            );
+            if (distacia > 0.01f)
+            {
+                Animation.SetBool("Andando", true);
 
-            transform.position = posicao;
+                posicao.x = Mathf.MoveTowards(
+                        posicao.x,
+                        destinoX,
+                        velocidade * Time.deltaTime
+                    );
+
+
+
+                transform.position = posicao;
+
+            }
+            else
+            {
+                posicao.x = destinoX;
+                transform.position = posicao;
+                Animation.SetBool("Andando", false);
+            }
         }
-
         void VirarPersonagem()
         {
             if (Mathf.Abs(destinoX - transform.position.x) > 0.01f)
@@ -86,4 +105,10 @@ public class MovimentoPlayer : MonoBehaviour
         return Mathf.Abs(transform.position.x - porta.position.x) <= distancia;
     }
 
-}
+
+    //void Andar()
+    //{
+      //  Animation.SetBool("Andando", true);
+    }
+
+

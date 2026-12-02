@@ -7,7 +7,7 @@ public class Itens : MonoBehaviour
 
     public void Coletar()
     {
-        Inventário.Instance.AddItem(idItem);
+        Inventario.Instance.AddItem(idItem);
 
         Destroy(gameObject);
     }

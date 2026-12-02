@@ -1,10 +1,13 @@
 
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Porta : MonoBehaviour
 {
     public int proximaSala;
 
+    [Header("Ponto da porta")]
+    public Transform pontoDaPorta;
 
     [Header("Precisa Chave")]
     public bool precisaChave;
@@ -23,55 +26,73 @@ public class Porta : MonoBehaviour
 
     void OnMouseDown()
     {
+        
         Interagir();
+       
     }
 
     public void Interagir()
     {
+        
         if (Pausa.jogoPausado)
             return;
         MovimentoPlayer player =
             FindAnyObjectByType<MovimentoPlayer>();
 
         if (player == null)
-            return;
-
-        if (!player.EstaPerto(transform, distanciaInteracao))
         {
-            player.MoverParaPorta(transform, distanciaInteracao);
             return;
         }
 
+        if (!player.EstaPerto(transform, distanciaInteracao))
+        {
+            
+            player.MoverParaPorta(transform, distanciaInteracao);
+            return;
+        }
+        
         GerenciadorCenas gerenciador =
             FindAnyObjectByType<GerenciadorCenas>();
 
         if (gerenciador == null)
+        {
+            
             return;
+        }
+      
 
         if (precisaChave)
-        {
-            if (Inventário.Instance.PossuiItem(IdChaveQPrecisa))
-                return;
+{
+    if (!Inventario.Instance.PossuiItem(IdChaveQPrecisa))
+    {
+        Debug.Log("Sem chave");
+        return;
+    }
 
-            if (!Inventário.Instance.PossuiItem(IdChaveQPrecisa))
-            {
-                Debug.Log("Sem chave");
-                return;
-            }
-
-            Inventário.Instance.RemoverItem(IdChaveQPrecisa);
+    Inventario.Instance.RemoverItem(IdChaveQPrecisa);
 
         }
+      
         if (gerenciador.finalPiorAinda == itensChaves)
         {
             gerenciador.TrocarCena(salaFinalPA);
         }
         else
         {
+            
             gerenciador.TrocarCena(proximaSala);
             gerenciador.possuiChave = false;
         }
     }
+    public void MudarCena()
+    {
+        SceneManager.LoadScene("");
+    }
+    public void MudarCena2()
+    {
+        SceneManager.LoadScene("Final2");
+    }
+
 }
 
 
