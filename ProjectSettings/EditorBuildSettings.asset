@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MenuPrincipal.unity
+    guid: ceb96f465015aee44b3624383795ee5b
+  - enabled: 1
+    path: Assets/Scenes/CelaComeco.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/ForaCelaComeco.unity
+    guid: 2a38eac64b5126d47b9c9d4123843dbc
+  - enabled: 1
+    path: Assets/Scenes/CorredorCela.unity
+    guid: f4f95c130ed83a5489dc404a6eda2581
+  - enabled: 1
+    path: Assets/Scenes/SalaXerife.unity
+    guid: 0b78f2ed678457a499136246de56809d
+  - enabled: 1
+    path: Assets/Scenes/CorredorDelegacia1.unity
+    guid: 4d64819a874ade74eb04972f668b3e8d
+  - enabled: 1
+    path: Assets/Scenes/CorredorDelegacia2.unity
+    guid: 495efecb5f0fef048bc0af9c705c6f29
+  - enabled: 1
+    path: Assets/Scenes/CozinhaDelegacia.unity
+    guid: 73f207613159f4245b8acf160793e6ac
+  - enabled: 1
+    path: Assets/Scenes/Deposito.unity
+    guid: e55cabbc7c0f66248acf677627c2c105
+  - enabled: 1
+    path: Assets/Scenes/GaragemDelegacia.unity
+    guid: d1c59f2a1e7ff3345a0c3be9fd448b12
+  - enabled: 1
+    path: Assets/Scenes/SalaDeEvidencias.unity
+    guid: fba0c5d1b75892d40b3af2e2fabf1ca3
+  - enabled: 1
+    path: Assets/Scenes/Recepcao.unity
+    guid: a548e2a7c03c45e4aa66690c64403950
+  - enabled: 1
+    path: Assets/Scenes/ForaDelegacia.unity
+    guid: 73b50edfed59d2c488f9b865fa708d3b
+  - enabled: 1
+    path: Assets/Scenes/Rua1.unity
+    guid: 2808933f66f16c44688d0fc40c2cc16e
+  - enabled: 1
+    path: Assets/Scenes/Rua2.unity
+    guid: f96b9dafa68031f45ae879dcc1d67b32
+  - enabled: 1
+    path: Assets/Scenes/Casa1.unity
+    guid: 490bf70436291e644bbc00c358269c5a
+  - enabled: 1
+    path: Assets/Scenes/Casa2.unity
+    guid: 57ab7d0b9bfcdef4da3fd6ea24f98c6e
+  - enabled: 1
+    path: Assets/Scenes/CasaHistoria.unity
+    guid: 8cfa30df69316ea40a8472b96a35e6ad
+  - enabled: 1
+    path: Assets/Scenes/CorredorCasa.unity
+    guid: bafe03b0dd4cc0a4991ab3190fd54be3
+  - enabled: 1
+    path: Assets/Scenes/SalaDeEstarCasa.unity
+    guid: 82d0dac32453e804393e6fbddfa0b17f
+  - enabled: 1
+    path: Assets/Scenes/CozinhaCasa.unity
+    guid: c03f76fd6eed0ac4cb5c22639932141e
+  - enabled: 1
+    path: Assets/Scenes/GaragemCasa.unity
+    guid: 41cbbcbda5c1f2146ab00ec152546e51
+  - enabled: 1
+    path: Assets/Scenes/BanheiroCasa.unity
+    guid: d32117e0286dad54b95c5fb6f66fa349
+  - enabled: 1
+    path: Assets/Scenes/QuartoCasa.unity
+    guid: e382d240c031276419c3ab48f0d3a355
+  - enabled: 1
+    path: Assets/Scenes/Cemiterio.unity
+    guid: 4eff659fe54b01348bcd44b6319b3c01
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
